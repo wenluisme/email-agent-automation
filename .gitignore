@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.sensitive_terms
+config.yaml
+config.json
+runs/
+*.log
+tokens.json
+api_raw.json
+send_log.csv
+send_manifest.json
+suppression_list.csv

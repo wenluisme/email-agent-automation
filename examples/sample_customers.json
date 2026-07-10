@@ -1,0 +1,38 @@
+[
+  {
+    "uid": "1001",
+    "email": "customer.one@example.com",
+    "username": "customer_one",
+    "owner_id": "owner_a",
+    "source": "signup",
+    "has_unpaid_order": true,
+    "trial_state": "",
+    "consume_rate": 0,
+    "package_name": "Residential Proxy",
+    "business_scope": "ecommerce data collection"
+  },
+  {
+    "uid": "1002",
+    "email": "customer.two@example.com",
+    "username": "customer_two",
+    "owner_id": "owner_b",
+    "source": "trial",
+    "has_unpaid_order": false,
+    "trial_state": "active",
+    "consume_rate": 72,
+    "package_name": "Datacenter Proxy",
+    "business_scope": "SEO monitoring"
+  },
+  {
+    "uid": "1003",
+    "email": "do-not-contact@example.com",
+    "username": "suppressed_user",
+    "owner_id": "owner_a",
+    "source": "paid_user",
+    "has_unpaid_order": false,
+    "trial_state": "",
+    "consume_rate": 100,
+    "package_name": "Static ISP Proxy",
+    "business_scope": "ad verification"
+  }
+]

@@ -1,0 +1,6 @@
+# Copy this file to .sensitive_terms before publishing.
+# Add private company names, domains, real emails, real names, tokens,
+# internal project names, and any other terms that must not appear publicly.
+private-company-name
+private-api-domain.example
+real-person@example.com

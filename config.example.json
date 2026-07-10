@@ -1,0 +1,39 @@
+{
+  "campaign": {
+    "name": "demo-account-manager-campaign",
+    "dry_run": true,
+    "output_dir": "runs",
+    "language": "en",
+    "recent_send_window_days": 7,
+    "per_account_daily_limit": 50,
+    "interval_seconds_per_account": 120,
+    "parallel_accounts": true
+  },
+  "data_source": {
+    "type": "local_json",
+    "path": "examples/sample_customers.json"
+  },
+  "suppression": {
+    "path": "examples/sample_suppression_list.csv"
+  },
+  "send_history": {
+    "path": "runs/send_history.csv"
+  },
+  "sender": {
+    "type": "console"
+  },
+  "account_managers": {
+    "owner_a": {
+      "display_name": "Alex Morgan",
+      "email": "alex@example.com",
+      "telegram": "@alex_example",
+      "whatsapp": "+1 000 000 0000"
+    },
+    "owner_b": {
+      "display_name": "Jamie Lee",
+      "email": "jamie@example.com",
+      "telegram": "@jamie_example",
+      "whatsapp": "+1 000 000 0001"
+    }
+  }
+}
